@@ -1,0 +1,11 @@
+# 编译产物
+dist/
+*.exe
+
+# 开发期临时脚本
+build/_*.ps1
+
+# 日志与个人配置
+*.log
+.vscode/
+.idea/
